@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentions légales — Marque-Page</title>
+    <meta name="description" content="Mentions légales du site de la librairie Marque-Page : éditeur, hébergement, données personnelles et crédits.">
+    <link rel="icon" href="src/icons/favicon.svg">
+    <link rel="stylesheet" href="src/css/style.css">
+    <script type="module" src="src/js/script.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <a class="header__logo" href="index.html">
+            <img class="header__icone" src="src/icons/book-open.svg" alt="" width="24" height="24">
+            <img class="header__icone header__icone--clair" src="src/icons/book-open-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+        </a>
+
+        <button class="header__bouton" type="button"
+                aria-expanded="true" aria-controls="menu" aria-label="Fermer le menu" hidden>
+            <img class="header__ouvrir" src="src/icons/menu.svg" alt="" width="24" height="24">
+            <img class="header__fermer" src="src/icons/x-clair.svg" alt="" width="24" height="24">
+        </button>
+
+        <nav class="header__menu" id="menu" aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="rencontres.html">Les rencontres</a></li>
+                <li><a href="la-librairie.html">La librairie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page">
+        <nav class="ariane" aria-label="Fil d’Ariane">
+            <p><a href="index.html">Accueil</a> &nbsp;/&nbsp; Mentions légales</p>
+        </nav>
+        
+        <h1>Mentions légales</h1>
+
+        <section class="mention">
+            <h2>Éditeur du site</h2>
+            <p>Marque-Page, SARL au capital de 10 000 €, 21 rue des Tilleuls, 25200 Montbéliard. RCS : [numéro fictif]. Directrice de la publication : Lucie Ferrand, gérante.</p>
+        </section>
+
+        <section class="mention">
+            <h2>Hébergement</h2>
+            <p>Netlify, Inc., San Francisco, États-Unis. [Adresse complète à recopier depuis la page légale de Netlify.]</p>
+        </section>
+
+        <section class="mention">
+            <h2>Données personnelles</h2>
+            <p>Les données du formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni conservées au-delà d’un an. Vous pouvez demander leur suppression à <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a>.</p>
+        </section>
+
+        <section class="mention">
+            <h2>Crédits</h2>
+            <p>Site réalisé par Eloi COULON, étudiant en BUT MMI à l’IUT Nord Franche-Comté, dans le cadre d’une SAÉ — client fictif. Photographies : BanhKem 236, Andres Molina, Ninthgrid, Michał Parzuchowski, Martin Baron, Debby Hudson, Clay Banks, Metin Ozer, Jingxi Lau, Priscilla Du Preez et Angelina, sur Unsplash. Vidéo : [auteur, Pexels]. Polices : Bricolage Grotesque et Atkinson Hyperlegible Next (SIL Open Font License). Icônes : Lucide (licence ISC).</p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__logo">
+            <img src="src/icons/book-open-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+        </p>
+
+        <address class="footer__coordonnees">
+            <div class="footer__adresse">
+                <p class="footer__nom">Librairie indépendante et café</p>
+                <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+                <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+            </div>
+            <div class="footer__contact">
+                <a href="mailto:lire@librairie-marquepage.fr">
+                    <img src="src/icons/mail-clair.svg" alt="" width="20" height="20">
+                    lire@librairie-marquepage.fr
+                </a>
+                <a href="tel:+33353010088">
+                    <img src="src/icons/phone-clair.svg" alt="" width="20" height="20">
+                    03 53 01 00 88
+                </a>
+            </div>
+        </address>
+
+        <hr class="footer__filet">
+
+        <nav aria-label="Navigation de pied de page">
+            <ul class="footer__liens">
+                <li><a href="rencontres.html">Les rencontres</a></li>
+                <li><a href="la-librairie.html">La librairie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html" aria-current="page">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p class="footer__copyright">© 2027 Marque-Page</p>
+    </footer>
+</body>
+</html>

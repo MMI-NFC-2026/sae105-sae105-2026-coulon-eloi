@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Marque-Page</title>
+    <meta name="description" content="Écrire à la librairie Marque-Page, réserver une rencontre ou commander un livre. 21 rue des Tilleuls, 25200 Montbéliard.">
+    <link rel="icon" href="src/icons/favicon.svg">
+    <link rel="stylesheet" href="src/css/style.css">
+    <script type="module" src="src/js/script.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <a class="header__logo" href="index.html">
+            <img class="header__icone" src="src/icons/book-open.svg" alt="" width="24" height="24">
+            <img class="header__icone header__icone--clair" src="src/icons/book-open-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+        </a>
+
+        <button class="header__bouton" type="button"
+                aria-expanded="true" aria-controls="menu" aria-label="Fermer le menu" hidden>
+            <img class="header__ouvrir" src="src/icons/menu.svg" alt="" width="24" height="24">
+            <img class="header__fermer" src="src/icons/x-clair.svg" alt="" width="24" height="24">
+        </button>
+
+        <nav class="header__menu" id="menu" aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="rencontres.html">Les rencontres</a></li>
+                <li><a href="la-librairie.html">La librairie</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page">
+
+        <nav class="ariane" aria-label="Fil d’Ariane">
+            <p><a href="index.html">Accueil</a> &nbsp;/&nbsp; Contact</p>
+        </nav>
+
+        <div class="titre">
+            <h1>Contact</h1>
+            <p class="chapo">Un livre à commander, une rencontre à réserver, une idée de club ? Écrivez-nous, ou passez nous voir : le café est toujours chaud.</p>
+        </div>
+
+        <form class="formulaire" action="https://formspree.io/f/xxxxxxxx" method="post">
+            <div class="champ">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" autocomplete="name" required>
+            </div>
+
+            <div class="champ">
+                <label for="courriel">Courriel</label>
+                <input type="email" id="courriel" name="courriel" autocomplete="email" required
+                       aria-describedby="aide-courriel">
+                <p class="champ__aide" id="aide-courriel">Pour vous répondre — jamais transmis.</p>
+            </div>
+
+            <div class="champ">
+                <label for="telephone">Téléphone (facultatif)</label>
+                <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+            </div>
+
+            <div class="champ">
+                <label for="objet">Objet</label>
+                <select id="objet" name="objet" required>
+                    <option value="">Choisir un objet</option>
+                    <option>Réserver une rencontre</option>
+                    <option>Commander un livre</option>
+                    <option>Club de lecture</option>
+                    <option>Autre</option>
+                </select>
+                <p class="champ__aide">Réserver une rencontre · Commander un livre · Club de lecture · Autre</p>
+            </div>
+
+            <div class="champ">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <div class="consentement">
+                <input type="checkbox" id="accord" name="accord" required>
+                <label for="accord">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+            </div>
+
+            <button class="bouton" type="submit">
+                Envoyer le message
+                <img src="src/icons/arrow-right-clair.svg" alt="" width="24" height="24">
+            </button>
+        </form>
+
+        <section class="trouver">
+            <h2>Nous trouver</h2>
+
+            <address class="trouver__coordonnees">
+                <p class="trouver__ligne">
+                    <img src="src/icons/map-pin.svg" alt="" width="16" height="16">
+                    21 rue des Tilleuls, 25200 Montbéliard
+                </p>
+                <p class="trouver__ligne">
+                    <img src="src/icons/clock.svg" alt="" width="16" height="16">
+                    du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h
+                </p>
+                <a class="trouver__lien" href="mailto:lire@librairie-marquepage.fr">
+                    <img src="src/icons/mail.svg" alt="" width="16" height="16">
+                    lire@librairie-marquepage.fr
+                </a>
+                <a class="trouver__lien" href="tel:+33353010088">
+                    <img src="src/icons/phone.svg" alt="" width="16" height="16">
+                    03 53 01 00 88
+                </a>
+            </address>
+
+            <div class="plan">
+                <img src="src/icons/map-pin-gris.svg" alt="" width="24" height="24">
+                <p>Plan d’accès — 21 rue des Tilleuls</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__logo">
+            <img src="src/icons/book-open-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+        </p>
+
+        <address class="footer__coordonnees">
+            <div class="footer__adresse">
+                <p class="footer__nom">Librairie indépendante et café</p>
+                <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+                <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+            </div>
+            <div class="footer__contact">
+                <a href="mailto:lire@librairie-marquepage.fr">
+                    <img src="src/icons/mail-clair.svg" alt="" width="20" height="20">
+                    lire@librairie-marquepage.fr
+                </a>
+                <a href="tel:+33353010088">
+                    <img src="src/icons/phone-clair.svg" alt="" width="20" height="20">
+                    03 53 01 00 88
+                </a>
+            </div>
+        </address>
+
+        <hr class="footer__filet">
+
+        <nav aria-label="Navigation de pied de page">
+            <ul class="footer__liens">
+                <li><a href="rencontres.html">Les rencontres</a></li>
+                <li><a href="la-librairie.html">La librairie</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p class="footer__copyright">© 2027 Marque-Page</p>
+    </footer>
+</body>
+</html>

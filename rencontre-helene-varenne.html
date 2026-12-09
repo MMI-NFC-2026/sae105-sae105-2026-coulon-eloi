@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rencontre avec Hélène Varenne — Marque-Page</title>
+    <meta name="description" content="Vendredi 8 janvier 2027 à 19 h, Hélène Varenne présente son roman Les Rives à la librairie Marque-Page. Entrée libre, sur réservation.">
+    <link rel="icon" href="src/icons/favicon.svg">
+    <link rel="stylesheet" href="src/css/style.css">
+    <script type="module" src="src/js/script.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <a class="header__logo" href="index.html">
+            <img class="header__icone" src="src/icons/book-open.svg" alt="" width="24" height="24">
+            <img class="header__icone header__icone--clair" src="src/icons/book-open-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+        </a>
+
+        <button class="header__bouton" type="button"
+                aria-expanded="true" aria-controls="menu" aria-label="Fermer le menu" hidden>
+            <img class="header__ouvrir" src="src/icons/menu.svg" alt="" width="24" height="24">
+            <img class="header__fermer" src="src/icons/x-clair.svg" alt="" width="24" height="24">
+        </button>
+
+        <nav class="header__menu" id="menu" aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="rencontres.html" aria-current="page">Les rencontres</a></li>
+                <li><a href="la-librairie.html">La librairie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page">
+
+        <nav class="ariane" aria-label="Fil d’Ariane">
+            <p><a href="index.html">Accueil</a> &nbsp;/&nbsp; <a href="rencontres.html">Les rencontres</a> &nbsp;/&nbsp; Rencontre avec Hélène Varenne</p>
+        </nav>
+
+        <div class="titre">
+            <p class="etiquette">Rencontre</p>
+            <h1>Rencontre avec Hélène Varenne</h1>
+            <p class="chapo">Après deux romans salués par la critique, Hélène Varenne revient avec <cite>Les Rives</cite>, l’histoire d’une famille d’horlogers du Haut-Doubs sur trois générations. Elle sera à la librairie pour en parler.</p>
+        </div>
+
+        <figure class="figure">
+            <div class="photo">
+                <img src="medias/fiche-1.jpg" width="624" height="416"
+                     alt="Une pile de romans neufs sur une table">
+            </div>
+            <figcaption><cite>Les Rives</cite>, en vitrine de la librairie depuis sa sortie.</figcaption>
+        </figure>
+
+        <dl class="infos">
+            <div>
+                <dt>Date</dt>
+                <dd><time datetime="2027-01-08T19:00">vendredi 8 janvier 2027, 19 h</time></dd>
+            </div>
+            <div>
+                <dt>Invitée</dt>
+                <dd>Hélène Varenne, romancière</dd>
+            </div>
+            <div>
+                <dt>Durée</dt>
+                <dd>une heure d’échange, puis dédicaces</dd>
+            </div>
+            <div>
+                <dt>Entrée</dt>
+                <dd>libre, sur réservation</dd>
+            </div>
+            <div>
+                <dt>Places</dt>
+                <dd>40, il en reste 12</dd>
+            </div>
+        </dl>
+
+        <a class="bouton" href="contact.html">
+            Réserver ma place
+            <img src="src/icons/arrow-right-clair.svg" alt="" width="24" height="24">
+        </a>
+
+        <section class="programme">
+            <h2>Au programme</h2>
+            <ul class="programme__liste">
+                <li><img src="src/icons/check.svg" alt="" width="24" height="24"> Lecture d’un extrait par l’autrice</li>
+                <li><img src="src/icons/check.svg" alt="" width="24" height="24"> Échange animé par Lucie, libraire</li>
+                <li><img src="src/icons/check.svg" alt="" width="24" height="24"> Questions du public</li>
+                <li><img src="src/icons/check.svg" alt="" width="24" height="24"> Dédicaces autour d’un verre</li>
+            </ul>
+        </section>
+
+        <section class="livre">
+            <h2>Le livre</h2>
+            <p><cite>Les Rives</cite>, Éditions du Pont-Levis, 320 pages, 21 €. Disponible à la librairie, et à réserver dès maintenant pour la dédicace.</p>
+        </section>
+
+        <section class="galerie">
+            <h2>En images</h2>
+            <div class="galerie__liste">
+                <div class="photo">
+                    <img src="medias/fiche-1-galerie-1.jpg" width="304" height="304" loading="lazy"
+                         data-full-img="medias/fiche-1-galerie-1-grand.jpg"
+                         alt="Un public assis dans une librairie">
+                </div>
+                <div class="photo">
+                    <img src="medias/fiche-1-galerie-2.jpg" width="304" height="304" loading="lazy"
+                         data-full-img="medias/fiche-1-galerie-2-grand.jpg"
+                         alt="Une autrice qui dédicace un livre, vue de loin">
+                </div>
+            </div>
+        </section>
+
+        <section class="autre">
+            <h2>Un autre rendez-vous ?</h2>
+
+            <article class="carte">
+                <div class="photo">
+                    <img src="medias/item-2-club-de-lecture-premiers-romans.jpg" width="624" height="352"
+                         alt="Des lecteurs autour d’une table, livres ouverts" loading="lazy">
+                </div>
+                <div class="carte__contenu">
+                    <p class="etiquette">Club de lecture</p>
+                    <h3 class="carte__titre"><a href="club-premiers-romans.html">Club de lecture : premiers romans</a></h3>
+                    <p class="carte__info">
+                        <img src="src/icons/calendar.svg" alt="" width="16" height="16">
+                        <time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time>
+                    </p>
+                    <p class="carte__info">
+                        <img src="src/icons/users.svg" alt="" width="16" height="16">
+                        Entrée libre · 15 places
+                    </p>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <dialog id="lightbox">
+        <img src="medias/fiche-1-galerie-1-grand.jpg" alt="">
+    </dialog>
+
+    <footer class="footer">
+        <p class="footer__logo">
+            <img src="src/icons/book-open-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+        </p>
+
+        <address class="footer__coordonnees">
+            <div class="footer__adresse">
+                <p class="footer__nom">Librairie indépendante et café</p>
+                <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+                <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+            </div>
+            <div class="footer__contact">
+                <a href="mailto:lire@librairie-marquepage.fr">
+                    <img src="src/icons/mail-clair.svg" alt="" width="20" height="20">
+                    lire@librairie-marquepage.fr
+                </a>
+                <a href="tel:+33353010088">
+                    <img src="src/icons/phone-clair.svg" alt="" width="20" height="20">
+                    03 53 01 00 88
+                </a>
+            </div>
+        </address>
+
+        <hr class="footer__filet">
+
+        <nav aria-label="Navigation de pied de page">
+            <ul class="footer__liens">
+                <li><a href="rencontres.html" aria-current="page">Les rencontres</a></li>
+                <li><a href="la-librairie.html">La librairie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p class="footer__copyright">© 2027 Marque-Page</p>
+    </footer>
+</body>
+</html>

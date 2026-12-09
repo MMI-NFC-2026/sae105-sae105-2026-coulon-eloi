@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marque-Page — Librairie-café à Montbéliard</title>
+    <meta name="description" content="Librairie indépendante et café à Montbéliard : 12 000 livres, un chocolat chaud, et chaque semaine une rencontre, un club de lecture ou une lecture pour les enfants.">
+    <link rel="icon" href="src/icons/favicon.svg">
+    <link rel="stylesheet" href="src/css/style.css">
+    <script type="module" src="src/js/script.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <a class="header__logo" href="index.html">
+            <img class="header__icone" src="src/icons/book-open.svg" alt="" width="24" height="24">
+            <img class="header__icone header__icone--clair" src="src/icons/book-open-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+        </a>
+
+        <button class="header__bouton" type="button"
+                aria-expanded="true" aria-controls="menu" aria-label="Fermer le menu" hidden>
+            <img class="header__ouvrir" src="src/icons/menu.svg" alt="" width="24" height="24">
+            <img class="header__fermer" src="src/icons/x-clair.svg" alt="" width="24" height="24">
+        </button>
+
+        <nav class="header__menu" id="menu" aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html" aria-current="page">Accueil</a></li>
+                <li><a href="rencontres.html">Les rencontres</a></li>
+                <li><a href="la-librairie.html">La librairie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="accroche">
+            <p class="etiquette">Librairie-café</p>
+            <h1>Un livre, un café, et quelqu’un pour en parler.</h1>
+            <p class="accroche__texte">
+                Une librairie indépendante de 12 000 livres, un comptoir où l’on sert le meilleur chocolat chaud de la ville, et chaque semaine une rencontre, un club de lecture ou une lecture pour les enfants.
+            </p>
+            <a class="bouton" href="rencontres.html">
+                Voir les rencontres
+                <img src="src/icons/arrow-right-clair.svg" alt="" width="24" height="24">
+            </a>
+            <div class="photo">
+                <img src="medias/accroche.jpg" width="624" height="416"
+                     alt="L’intérieur chaleureux d’une librairie, des étagères et une tasse de café">
+            </div>
+        </section>
+
+        <section class="rencontres">
+            <h2>Les prochaines rencontres</h2>
+            <p>Entrée libre dans la limite des places. Pour les rencontres d’auteurs, réservez : la salle est petite et se remplit vite.</p>
+            <div class="carrousel">
+                <div class="carrousel__commandes" hidden>
+                    <button class="carrousel__precedent" type="button"
+                            aria-controls="carrousel-rencontres" aria-label="Rencontre précédente">
+                        <img src="src/icons/arrow-right-fonce.svg" alt="" width="24" height="24">
+                    </button>
+                    <button class="carrousel__suivant" type="button"
+                            aria-controls="carrousel-rencontres" aria-label="Rencontre suivante">
+                        <img src="src/icons/arrow-right-fonce.svg" alt="" width="24" height="24">
+                    </button>
+                </div>
+                <div class="carrousel__liste" id="carrousel-rencontres">
+                    <article class="carte">
+                        <div class="photo">
+                            <img src="medias/item-1-rencontre-avec-helene-varenne.jpg" width="624" height="352"
+                                 alt="Une pile de romans neufs sur une table" loading="lazy">
+                        </div>
+                        <div class="carte__contenu">
+                            <p class="etiquette">Rencontre</p>
+                            <h3 class="carte__titre"><a href="rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h3>
+                            <p class="carte__info">
+                                <img src="src/icons/calendar.svg" alt="" width="16" height="16">
+                                <time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time>
+                            </p>
+                            <p class="carte__info">
+                                <img src="src/icons/users.svg" alt="" width="16" height="16">
+                                Sur réservation · 40 places
+                            </p>
+                        </div>
+                    </article>
+                    <article class="carte">
+                        <div class="photo">
+                            <img src="medias/item-2-club-de-lecture-premiers-romans.jpg" width="624" height="352"
+                                 alt="Des lecteurs autour d’une table, livres ouverts" loading="lazy">
+                        </div>
+                        <div class="carte__contenu">
+                            <p class="etiquette">Club de lecture</p>
+                            <h3 class="carte__titre"><a href="club-premiers-romans.html">Club de lecture : premiers romans</a></h3>
+                            <p class="carte__info">
+                                <img src="src/icons/calendar.svg" alt="" width="16" height="16">
+                                <time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time>
+                            </p>
+                            <p class="carte__info">
+                                <img src="src/icons/users.svg" alt="" width="16" height="16">
+                                Entrée libre · 15 places
+                            </p>
+                        </div>
+                    </article>
+                    <article class="carte">
+                        <div class="photo">
+                            <img src="medias/item-3-contes-au-coin-du-feu.jpg" width="624" height="352"
+                                 alt="Un album illustré ouvert, des mains d’enfant" loading="lazy">
+                        </div>
+                        <div class="carte__contenu">
+                            <p class="etiquette">Lecture jeunesse</p>
+                            <h3 class="carte__titre">Contes au coin du feu</h3>
+                            <p class="carte__info">
+                                <img src="src/icons/calendar.svg" alt="" width="16" height="16">
+                                <time datetime="2027-01-13T15:00">Mer. 13 janv. · 15 h</time>
+                            </p>
+                            <p class="carte__info">
+                                <img src="src/icons/users.svg" alt="" width="16" height="16">
+                                Dès 4 ans · gratuit
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <a class="bouton bouton--contour" href="rencontres.html">
+                Tout le programme de l’hiver
+                <img src="src/icons/arrow-right-fonce.svg" alt="" width="24" height="24">
+            </a>
+        </section>
+
+        <section class="venir">
+            <h2>Venir à une rencontre</h2>
+            <ol class="venir__liste">
+                <li class="venir__etape">
+                    <p class="venir__numero" aria-hidden="true">1</p>
+                    <div>
+                        <h3>Vous réservez</h3>
+                        <p>Par le formulaire, par téléphone ou au comptoir. C’est gratuit.</p>
+                    </div>
+                </li>
+                <li class="venir__etape">
+                    <p class="venir__numero" aria-hidden="true">2</p>
+                    <div>
+                        <h3>Vous arrivez un peu avant</h3>
+                        <p>Le café est servi dès 18 h 30. Les places ne sont pas numérotées.</p>
+                    </div>
+                </li>
+                <li class="venir__etape">
+                    <p class="venir__numero" aria-hidden="true">3</p>
+                    <div>
+                        <h3>Vous rencontrez l’auteur</h3>
+                        <p>Une heure d’échange, puis les dédicaces. Le livre est en vente sur place.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <figure class="temoignage">
+            <blockquote>
+                <p>« Je suis venue pour un café. Je suis repartie avec trois romans et une place au club de lecture. Ça fait quatre ans. »</p>
+            </blockquote>
+            <figcaption>Danielle, lectrice fidèle</figcaption>
+        </figure>
+
+        <section class="club">
+            <h2>Le club de lecture vous attend</h2>
+            <p>Deux mardis par mois, une quinzaine de lecteurs parlent d’un livre choisi ensemble. Pas besoin de l’avoir aimé : il faut juste l’avoir lu. Gratuit, sans engagement.</p>
+            <a class="bouton" href="contact.html">
+                Réserver une place
+                <img src="src/icons/arrow-right-clair.svg" alt="" width="24" height="24">
+            </a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__logo">
+            <img src="src/icons/book-open-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+        </p>
+        <address class="footer__coordonnees">
+            <div class="footer__adresse">
+                <p class="footer__nom">Librairie indépendante et café</p>
+                <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+                <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+            </div>
+            <div class="footer__contact">
+                <a href="mailto:lire@librairie-marquepage.fr">
+                    <img src="src/icons/mail-clair.svg" alt="" width="20" height="20">
+                    lire@librairie-marquepage.fr
+                </a>
+                <a href="tel:+33353010088">
+                    <img src="src/icons/phone-clair.svg" alt="" width="20" height="20">
+                    03 53 01 00 88
+                </a>
+            </div>
+        </address>
+
+        <hr class="footer__filet">
+        <nav aria-label="Navigation de pied de page">
+            <ul class="footer__liens">
+                <li><a href="rencontres.html">Les rencontres</a></li>
+                <li><a href="la-librairie.html">La librairie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+        <p class="footer__copyright">© 2027 Marque-Page</p>
+    </footer>
+</body>
+</html>
