@@ -779,10 +779,19 @@ img[data-full-img] {
 .plan {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
     gap: var(--espace-xs);
-    height: 12.5rem;
+}
+
+.plan img {
+    display: block;
+    width: 100%;
+    border-radius: var(--rayon-moyen);
+}
+
+.plan figcaption {
+    font-size: var(--texte-taille-s);
+    line-height: 1.45;
+    color: var(--couleur-texte-secondaire);
 }
 
 /*page 404 */
