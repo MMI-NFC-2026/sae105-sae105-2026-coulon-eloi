@@ -12,7 +12,7 @@
 
 - **Nom** : Eloi COULON
 - **Groupe** : Gr B1
-- **URL du site** :
+- **URL du site** : https://marque-page.ecoulon.fr/
 - **URL Figma** : https://www.figma.com/design/6CEVANR83DBxu0wb6hMKQ5
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.

@@ -31,7 +31,7 @@ boutonMenu.addEventListener("click", () => {
 
 
 // *** CARROUSEL ***
-// Visible sur : https://TON-DOMAINE/index.html (section « Les prochaines rencontres »)
+// Visible sur : https://marque-page.ecoulon.fr/ (section « Les prochaines rencontres »)
 // D'après le TP 3 de R112 : on fait défiler la liste de la largeur d'une carte.
 
 const carrousel = document.querySelector("#carrousel-rencontres");
@@ -56,8 +56,8 @@ if (carrousel) {
 
 
 // *** LIGHTBOX : PHOTOS EN GRAND (ticket n° 3) ***
-// Visible sur : https://TON-DOMAINE/rencontre-helene-varenne.html
-//          et : https://TON-DOMAINE/club-premiers-romans.html
+// Visible sur : https://marque-page.ecoulon.fr/rencontre-helene-varenne
+//          et : https://marque-page.ecoulon.fr/club-premiers-romans
 // D'après le TP 5 de R112 (dialog + showModal + data-full-img), avec en plus
 // les boutons Précédent / Suivant / Fermer et la légende (attribut data-legende)
 const lightbox = document.querySelector("#lightbox");
