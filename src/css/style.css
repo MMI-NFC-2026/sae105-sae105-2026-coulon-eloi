@@ -426,16 +426,14 @@ html:has(.header--ouvert) {
     background-color: var(--couleur-image-lumiere);
 }
 
-.photo img,
-#lightbox img {
+.photo img {
     display: block;
     width: 100%;
     filter: grayscale(1);
     mix-blend-mode: multiply;
 }
 
-.photo::after,
-#lightbox::after {
+.photo::after {
     content: "";
     position: absolute;
     inset: 0;
@@ -655,32 +653,80 @@ html:has(.header--ouvert) {
     flex: 1;
 }
 
-/* Lightbox (TP 5) */
+/*Lightbox : photos en grand (ticket n° 3)*/
 img[data-full-img] {
     cursor: pointer;
 }
 
+/* la boîte prend tout l'écran, sur fond vert foncé */
 #lightbox {
-    max-width: 90vw;
-    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    max-height: 100%;
+    margin: 0;
+    padding: var(--espace-2xl) var(--espace-l);
     border: 0;
-    border-radius: var(--rayon-moyen);
-    background-color: var(--couleur-image-lumiere);
-    animation: zoom-in 0.6s;
+    background-color: transparent;
+    color: var(--couleur-texte-inverse);
 }
 
-#lightbox img {
-    max-height: 90vh;
-    width: auto;
+#lightbox[open] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--espace-l);
+    animation: zoom-in 0.4s;
 }
 
 #lightbox::backdrop {
-    background-color: rgb(31 30 27 / 0.85);
+    background-color: var(--couleur-surface-inverse);
+}
+
+.lightbox__figure {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-xs);
+    margin: 0;
+}
+
+.lightbox__legende {
+    font-size: var(--texte-taille-s);
+    line-height: 1.45;
+}
+
+.lightbox__commandes {
+    display: flex;
+    justify-content: center;
+    gap: var(--espace-s);
+}
+
+.lightbox__commandes button {
+    width: 3rem;
+    height: 3rem;
+    padding: 0.625rem;
+    border: 2px solid var(--couleur-texte-inverse);
+    border-radius: var(--rayon-pilule);
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.lightbox__commandes img {
+    display: block;
+}
+
+.lightbox__precedent img {
+    transform: rotate(180deg);
+}
+
+#lightbox :focus-visible {
+    outline-color: var(--couleur-accent-doux);
 }
 
 @keyframes zoom-in {
     from {
-        transform: scale(0.1);
+        transform: scale(0.8);
+        opacity: 0;
     }
 }
 
@@ -763,6 +809,49 @@ img[data-full-img] {
     text-align: center;
 }
 
+/*Coups de cœur (ticket n° 2)*/
+.coups-de-coeur,
+.coups-de-coeur__liste,
+.coup-de-coeur {
+    display: flex;
+    flex-direction: column;
+}
+
+.coups-de-coeur,
+.coups-de-coeur__liste {
+    gap: var(--espace-m);
+}
+
+.coups-de-coeur__liste {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.coup-de-coeur {
+    gap: var(--espace-xs);
+    padding: var(--espace-m) var(--espace-m) var(--espace-l);
+    border: 1px solid var(--couleur-bordure-discrete);
+    border-radius: var(--rayon-moyen);
+}
+
+.coup-de-coeur h3 {
+    font-size: var(--texte-taille-l);
+    line-height: 1.25;
+    letter-spacing: 0;
+}
+
+.coup-de-coeur__auteur {
+    font-size: var(--texte-taille-s);
+    line-height: 1.45;
+    color: var(--couleur-texte-secondaire);
+}
+
+.coup-de-coeur__avis {
+    font-weight: 700;
+    color: var(--couleur-accent-principal);
+}
+
 /*Contact*/
 .trouver__coordonnees {
     font-style: normal;
@@ -824,7 +913,7 @@ img[data-full-img] {
 
 @media (prefers-reduced-motion: reduce) {
     .header--ouvert .header__menu,
-    #lightbox {
+   #lightbox[open] {
         animation: none;
     }
 

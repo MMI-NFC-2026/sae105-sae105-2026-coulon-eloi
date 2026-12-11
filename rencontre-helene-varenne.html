@@ -49,6 +49,7 @@
         <figure class="figure">
             <div class="photo">
                 <img src="medias/fiche-1.webp" width="624" height="416"
+                     data-full-img="medias/fiche-1.webp" data-legende="Les Rives, en vitrine de la librairie depuis sa sortie."
                      alt="Une pile de romans neufs sur une table">
             </div>
             <figcaption><cite>Les Rives</cite>, en vitrine de la librairie depuis sa sortie.</figcaption>
@@ -138,8 +139,24 @@
 
     </main>
 
-    <dialog id="lightbox">
-        <img src="medias/fiche-1-galerie-1-grand.webp" alt="">
+     <dialog id="lightbox" class="lightbox" aria-label="Photo en grand">
+        <figure class="lightbox__figure">
+            <div class="photo">
+                <img class="lightbox__image" src="medias/fiche-1.webp" alt="">
+            </div>
+            <figcaption class="lightbox__legende"></figcaption>
+        </figure>
+        <div class="lightbox__commandes">
+            <button class="lightbox__precedent" type="button" aria-label="Photo précédente">
+                <img src="src/icons/arrow-right-clair.svg" alt="" width="24" height="24">
+            </button>
+            <button class="lightbox__fermer" type="button" aria-label="Fermer">
+                <img src="src/icons/x-clair.svg" alt="" width="24" height="24">
+            </button>
+            <button class="lightbox__suivant" type="button" aria-label="Photo suivante">
+                <img src="src/icons/arrow-right-clair.svg" alt="" width="24" height="24">
+            </button>
+        </div>
     </dialog>
 
     <footer class="footer">

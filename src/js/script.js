@@ -1,3 +1,9 @@
+// Code proposé par Claude Opus 5.5 (Anthropic), prompt : « allez on passe à la partie qu'il y a à faire aujourd'hui » puis « fais le ticket n° 3 avec les mêmes consignes que d'habitude » (menu du CM 6 R111, carrousel du TP 3 et lightbox du TP 5 de R112)
+
+// *** MENU ***
+// Visible sur : toutes les pages, par exemple https://TON-DOMAINE/index.html (bouton en haut à droite)
+// Cours R111 CM 6 : bouton avec aria-expanded + menu caché avec hidden.
+
 const header = document.querySelector(".header");
 const boutonMenu = document.querySelector(".header__bouton");
 const menu = document.querySelector("#menu");
@@ -24,6 +30,10 @@ boutonMenu.addEventListener("click", () => {
 });
 
 
+// *** CARROUSEL ***
+// Visible sur : https://TON-DOMAINE/index.html (section « Les prochaines rencontres »)
+// D'après le TP 3 de R112 : on fait défiler la liste de la largeur d'une carte.
+
 const carrousel = document.querySelector("#carrousel-rencontres");
 
 if (carrousel) {
@@ -45,15 +55,59 @@ if (carrousel) {
 }
 
 
-
+// *** LIGHTBOX : PHOTOS EN GRAND (ticket n° 3) ***
+// Visible sur : https://TON-DOMAINE/rencontre-helene-varenne.html
+//          et : https://TON-DOMAINE/club-premiers-romans.html
+// D'après le TP 5 de R112 (dialog + showModal + data-full-img), avec en plus
+// les boutons Précédent / Suivant / Fermer et la légende (attribut data-legende)
 const lightbox = document.querySelector("#lightbox");
-const lightboxImg = document.querySelector("#lightbox img");
+if (lightbox) {
+    const lightboxImg = document.querySelector(".lightbox__image");
+    const lightboxLegende = document.querySelector(".lightbox__legende");
+    const photos = document.querySelectorAll("[data-full-img]");
+    let numero = 0; // la photo affichée
 
-lightbox?.addEventListener("click", () => lightbox.close());
+  
+    function afficherPhoto() {
+        const photo = photos[numero];
+        lightboxImg.src = photo.dataset.fullImg;
+        lightboxImg.alt = photo.alt;
 
-document.body.addEventListener("click", (evt) => {
-    if (!evt.target.matches("[data-full-img]")) return;
-    lightboxImg.src = evt.target.dataset.fullImg;
-    lightboxImg.alt = evt.target.alt;
-    lightbox.showModal();
-});
+        if (photo.dataset.legende) {
+            lightboxLegende.textContent = photo.dataset.legende;
+            lightboxLegende.hidden = false;
+        } else {
+            lightboxLegende.hidden = true;
+        }
+    }
+
+
+    photos.forEach((photo, index) => {
+        photo.addEventListener("click", () => {
+            numero = index;
+            afficherPhoto();
+            lightbox.showModal();
+        });
+    });
+
+
+    document.querySelector(".lightbox__precedent").addEventListener("click", () => {
+        numero = numero - 1;
+        if (numero < 0) {
+            numero = photos.length - 1;
+        }
+        afficherPhoto();
+    });
+
+    document.querySelector(".lightbox__suivant").addEventListener("click", () => {
+        numero = numero + 1;
+        if (numero >= photos.length) {
+            numero = 0;
+        }
+        afficherPhoto();
+    });
+
+    document.querySelector(".lightbox__fermer").addEventListener("click", () => {
+        lightbox.close();
+    });
+}
